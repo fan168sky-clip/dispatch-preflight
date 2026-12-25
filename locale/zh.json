@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dispatch 航前准备",
+    "description": "面向签派与飞行签派的航前准备面板：输入航班号后自动查询起降机场（adsbdb.com，需核对）；填写航班号与北京时间日期后自动填入计划起降时刻（优先 FlightStats，CZ/CSN 航班未查到可回退南航官网，需核对）；自动查询公开航路计划（FlightAware IFR Route Analyzer），按起降机场对共享写入本地航路记忆，在线失败回退记忆，多条不同航路全部展示（航路点序列差异达到10%视为新航路），未填写航路备降场时自动选场（优先大城市、航路左右侧1000海里内）；计划起飞距当前超过24小时时附城市地面预报（Open-Meteo，只列温度、风、能见度（如有）、降水，仅供参考，不替代TAF/METAR）；另有 Windy 天气图截图（Rain/thunder、Flight dangers、Clear air turbulence，按预计起飞/落地时间截取并叠加近似航线，需本机 Chrome/Edge）；抓取 METAR/TAF、按情报区筛选 SIGMET、抓取公开 NOTAM，按航班时段筛选并分级，可导出 Markdown。入口：左侧导航「dispatch 航前准备」，或让 Agent 调用 dispatch_preflight 工具。当前 NOTAM 仅来自 notams.online（FAA 源）单平台；城市预报、公司门户、Flysmart 机场图与 PPT 讲评尚未接入。仅作班前准备辅助，以公司放行系统与最新 PIB 为准。"
+  }
+}

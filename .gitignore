@@ -1,0 +1,8 @@
+# Runtime-generated data (specific flights, company operational data) — not part of the source
+memory/
+windy/
+
+# Node / package manager
+node_modules/
+*.log
+.DS_Store

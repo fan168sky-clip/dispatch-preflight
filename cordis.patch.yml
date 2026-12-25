@@ -1,0 +1,3 @@
+- insert:
+    - id: dispatch-preflight
+      name: '@fan168sky-clip/dispatch-preflight'

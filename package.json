@@ -1,0 +1,46 @@
+{
+  "name": "@fan168sky-clip/dispatch-preflight",
+  "version": "1.7.0",
+  "type": "module",
+  "description": "dispatch 航前准备：自动查询起降机场与计划时刻、公开航路计划（FlightAware，失败回退本地航路记忆，多条航路全部展示），自动选择航路备降场（优先大城市、航路左右侧1000海里内），超过24小时附城市地面预报（只列温度、风、能见度、降水），并生成 Windy 天气图截图（Rain/thunder、Flight dangers、Clear air turbulence，按起飞/落地时间、叠加近似航线），公开天气、SIGMET、NOTAM 与航前简报，可导出 Markdown。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fan168sky-clip/dispatch-preflight.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
